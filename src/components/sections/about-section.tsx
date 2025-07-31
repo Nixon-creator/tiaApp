@@ -27,7 +27,7 @@ export function AboutSection() {
           </div>
           <div className="flex flex-col items-center justify-center">
              <h3 className="text-2xl font-bold tracking-tighter mb-6 font-headline">Meet Our Leadership</h3>
-             <div className="flex flex-wrap justify-center gap-8">
+             <div className="flex flex-wrap justify-center gap-8 md:gap-12">
               {teamMembers.map((member) => (
                 <div key={member.name} className="flex flex-col items-center space-y-2">
                   <Avatar className="w-24 h-24">

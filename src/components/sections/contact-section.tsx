@@ -34,7 +34,7 @@ export function ContactSection() {
             </CardContent>
           </Card>
           <div className="space-y-6">
-             <h3 className="text-2xl font-bold tracking-tighter font-headline">
+             <h3 className="text-2xl font-bold tracking-tighter font-headline text-center sm:text-left">
               Contact Information
             </h3>
             <div className="space-y-4 text-lg">
