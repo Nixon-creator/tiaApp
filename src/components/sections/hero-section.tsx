@@ -1,0 +1,35 @@
+import Link from 'next/link';
+import { Button } from '@/components/ui/button';
+import { ArrowRight } from 'lucide-react';
+
+export function HeroSection() {
+  return (
+    <section id="hero" className="w-full py-20 md:py-32 lg:py-40 bg-card">
+      <div className="container px-4 md:px-6">
+        <div className="grid gap-6 lg:grid-cols-1 lg:gap-12 xl:grid-cols-1">
+          <div className="flex flex-col justify-center space-y-4 text-center">
+            <div className="space-y-2">
+              <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-primary">
+                Numeric Hub
+              </h1>
+              <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl">
+                Engineering the Future, from Silicon to Screen. We specialize in bespoke electronic systems and cutting-edge web & mobile applications.
+              </p>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-2 justify-center">
+              <Button asChild size="lg">
+                <Link href="#services">
+                  Explore Our Services
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Link>
+              </Button>
+              <Button asChild size="lg" variant="outline">
+                <Link href="#portfolio">View Our Work</Link>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
