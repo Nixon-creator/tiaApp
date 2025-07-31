@@ -4,12 +4,12 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Rocket } from 'lucide-react';
 
 const navLinks = [
-  { href: '#services', label: 'Services' },
-  { href: '#portfolio', label: 'Portfolio' },
-  { href: '#recommender', label: 'AI Recommender' },
-  { href: '#about', label: 'About Us' },
-  { href: '#blog', label: 'Blog' },
-  { href: '#contact', label: 'Contact' },
+  { href: '/services', label: 'Services' },
+  { href: '/portfolio', label: 'Portfolio' },
+  { href: '/recommender', label: 'AI Recommender' },
+  { href: '/about', label: 'About Us' },
+  { href: '/blog', label: 'Blog' },
+  { href: '/contact', label: 'Contact' },
 ];
 
 export function Header() {
@@ -54,7 +54,7 @@ export function Header() {
             </SheetContent>
           </Sheet>
           <Button asChild className="hidden md:inline-flex" variant="default">
-            <Link href="#contact">Get a Quote</Link>
+            <Link href="/contact">Get a Quote</Link>
           </Button>
         </div>
       </div>

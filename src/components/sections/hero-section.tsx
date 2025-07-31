@@ -18,13 +18,13 @@ export function HeroSection() {
             </div>
             <div className="flex flex-col sm:flex-row gap-2 justify-center">
               <Button asChild size="lg" className="w-full sm:w-auto">
-                <Link href="#services">
+                <Link href="/services">
                   Explore Our Services
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="w-full sm:w-auto">
-                <Link href="#portfolio">View Our Work</Link>
+                <Link href="/portfolio">View Our Work</Link>
               </Button>
             </div>
           </div>
