@@ -11,6 +11,37 @@
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
 
+// Static portfolio data to be used as a knowledge base for the recommender
+const portfolio = [
+    // Electronic Projects
+    {
+      title: 'IoT Weather Station',
+      description: 'A custom-designed PCB with multiple sensors for real-time weather data collection and transmission.',
+    },
+    {
+      title: 'Robotic Arm Controller',
+      description: 'High-precision motor control system for industrial automation, featuring custom firmware.',
+    },
+    {
+      title: 'Smart Home Hub',
+      description: 'An embedded system that integrates various smart home devices into a single, user-friendly interface.',
+    },
+    // Web & Mobile Projects
+    {
+      title: 'E-commerce Platform',
+      description: 'A scalable and secure online marketplace for a fashion retailer, built with Next.js and Stripe.',
+    },
+    {
+      title: 'Mobile Banking App',
+      description: 'A cross-platform mobile app for secure banking, featuring biometric authentication and real-time alerts.',
+    },
+    {
+      title: 'Project Management Tool',
+      description: 'A SaaS application designed to streamline team collaboration and project tracking for remote teams.',
+    },
+];
+
+
 const RecommendProjectsInputSchema = z.object({
   projectDescription: z
     .string()
@@ -41,12 +72,19 @@ const prompt = ai.definePrompt({
   output: {schema: RecommendProjectsOutputSchema},
   prompt: `You are an AI assistant specializing in recommending past projects based on user requirements.
 
-  Based on the following project description, recommend the most relevant projects from our portfolio.
+  You have access to the following portfolio of past projects:
+  {{#each portfolio}}
+  - Project: {{this.title}}
+    Description: {{this.description}}
+  {{/each}}
+
+  Based on the following user-provided project description, recommend the most relevant projects from the portfolio provided above.
 
   Project Description: {{{projectDescription}}}
 
   Ensure that the relevanceScore accurately reflects how well each project matches the user's needs.
   Return a list of projects that best fit the description, with a relevance score between 0 and 1.
+  Do not recommend projects that are not in the portfolio. If no projects are relevant, return an empty list.
   `,
 });
 
@@ -57,7 +95,7 @@ const recommendProjectsFlow = ai.defineFlow(
     outputSchema: RecommendProjectsOutputSchema,
   },
   async input => {
-    const {output} = await prompt(input);
+    const {output} = await prompt({...input, portfolio});
     return output!;
   }
 );
