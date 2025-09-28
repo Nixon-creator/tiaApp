@@ -26,6 +26,14 @@ const portfolio = [
       title: 'Smart Home Hub',
       description: 'An embedded system that integrates various smart home devices into a single, user-friendly interface.',
     },
+    {
+      title: 'Wearable Health Tracker',
+      description: 'A compact, low-power wearable device for monitoring vital signs, with Bluetooth connectivity.',
+    },
+    {
+      title: 'Automated Hydroponics System',
+      description: 'An IoT solution for monitoring and controlling nutrient levels and lighting for indoor farming.',
+    },
     // Web & Mobile Projects
     {
       title: 'E-commerce Platform',
@@ -38,6 +46,14 @@ const portfolio = [
     {
       title: 'Project Management Tool',
       description: 'A SaaS application designed to streamline team collaboration and project tracking for remote teams.',
+    },
+    {
+      title: 'Telemedicine Platform',
+      description: 'A HIPAA-compliant web application connecting patients with doctors for virtual consultations.',
+    },
+    {
+      title: 'Online Learning Hub',
+      description: 'A full-featured e-learning platform with video streaming, quizzes, and progress tracking.',
     },
 ];
 
