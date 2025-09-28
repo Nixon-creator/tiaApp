@@ -1,46 +1,47 @@
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import placeholderImages from '@/lib/placeholder-images.json';
 
 const electronicProjects = [
   {
-    title: 'IoT Weather Station',
-    description: 'A custom-designed PCB with multiple sensors for real-time weather data collection and transmission.',
-    image: 'https://placehold.co/600x400.png',
-    hint: 'circuit board',
+    title: 'IoT Weather Station for Farmers',
+    description: 'A rugged, solar-powered device providing real-time, localized weather data to smallholder farmers via SMS.',
+    image: placeholderImages.portfolio.electronics.weather.url,
+    hint: placeholderImages.portfolio.electronics.weather.hint,
   },
   {
-    title: 'Robotic Arm Controller',
-    description: 'High-precision motor control system for industrial automation, featuring custom firmware.',
-    image: 'https://placehold.co/600x400.png',
-    hint: 'robotics',
+    title: 'Robotics for Warehouse Automation',
+    description: 'Autonomous mobile robots (AMRs) for sorting and moving packages in a Lagos-based e-commerce warehouse.',
+    image: placeholderImages.portfolio.electronics.robotics.url,
+    hint: placeholderImages.portfolio.electronics.robotics.hint,
   },
   {
-    title: 'Smart Home Hub',
-    description: 'An embedded system that integrates various smart home devices into a single, user-friendly interface.',
-    image: 'https://placehold.co/600x400.png',
-    hint: 'smart home',
+    title: 'Smart Agri-Sensor Network',
+    description: 'An embedded system monitoring soil moisture and nutrient levels for a large-scale farm in the Rift Valley.',
+    image: placeholderImages.portfolio.electronics.smart_agri.url,
+    hint: placeholderImages.portfolio.electronics.smart_agri.hint,
   },
 ];
 
 const webMobileProjects = [
   {
-    title: 'E-commerce Platform',
-    description: 'A scalable and secure online marketplace for a fashion retailer, built with Next.js and Stripe.',
-    image: 'https://placehold.co/600x400.png',
-    hint: 'website design',
+    title: 'Pan-African FinTech App',
+    description: 'A mobile money and investment application with cross-border transaction capabilities, serving users in 5 countries.',
+    image: placeholderImages.portfolio.web.fintech.url,
+    hint: placeholderImages.portfolio.web.fintech.hint,
   },
   {
-    title: 'Mobile Banking App',
-    description: 'A cross-platform mobile app for secure banking, featuring biometric authentication and real-time alerts.',
-    image: 'https://placehold.co/600x400.png',
-    hint: 'mobile app',
+    title: 'Supply Chain & Logistics Platform',
+    description: 'A SaaS platform optimizing trucking and delivery routes for businesses operating across the SADC region.',
+    image: placeholderImages.portfolio.web.logistics.url,
+    hint: placeholderImages.portfolio.web.logistics.hint,
   },
   {
-    title: 'Project Management Tool',
-    description: 'A SaaS application designed to streamline team collaboration and project tracking for remote teams.',
-    image: 'https://placehold.co/600x400.png',
-    hint: 'dashboard interface',
+    title: 'Tele-Health Mobile Service',
+    description: 'A HIPAA-compliant app connecting patients in rural areas with doctors in major cities via video consultation.',
+    image: placeholderImages.portfolio.web.healthtech.url,
+    hint: placeholderImages.portfolio.web.healthtech.hint,
   },
 ];
 
@@ -52,13 +53,13 @@ export function PortfolioSection() {
           <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Our Work</div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Project Portfolio</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            A glimpse into the innovative solutions we've delivered for our clients.
+            A glimpse into the innovative solutions we've delivered for our partners across Africa.
           </p>
         </div>
         <Tabs defaultValue="electronics" className="w-full">
           <TabsList className="grid w-full grid-cols-2 max-w-md mx-auto mb-8">
-            <TabsTrigger value="electronics">Electronic Systems</TabsTrigger>
-            <TabsTrigger value="web-mobile">Web & Mobile</TabsTrigger>
+            <TabsTrigger value="electronics">Hardware & Systems</TabsTrigger>
+            <TabsTrigger value="web-mobile">Software Platforms</TabsTrigger>
           </TabsList>
           <TabsContent value="electronics">
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

@@ -4,7 +4,8 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, Rocket } from 'lucide-react';
+import { Menu, Globe } from 'lucide-react';
+import { VisuallyHidden } from '@radix-ui/react-visually-hidden';
 
 const navLinks = [
   { href: '/services', label: 'Services' },
@@ -22,8 +23,8 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-screen-2xl items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Rocket className="h-6 w-6 text-primary" />
-          <span className="font-bold font-headline text-lg">Numeric Hub</span>
+          <Globe className="h-6 w-6 text-primary" />
+          <span className="font-bold font-headline text-lg">Afro-Tech</span>
         </Link>
         <nav className="hidden flex-1 md:flex md:items-center md:gap-6 text-sm">
           {navLinks.map((link) => (
@@ -39,13 +40,15 @@ export function Header() {
         <div className="flex flex-1 items-center justify-end space-x-4">
           <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className="md:hidden" onClick={() => setIsSheetOpen(true)}>
+              <Button variant="ghost" size="icon" className="md:hidden">
                 <Menu className="h-5 w-5" />
                 <span className="sr-only">Toggle Menu</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-[300px] sm:w-[400px]">
-              <SheetTitle>Mobile Menu</SheetTitle>
+              <VisuallyHidden>
+                <SheetTitle>Mobile Menu</SheetTitle>
+              </VisuallyHidden>
               <nav className="flex flex-col gap-4 mt-8">
                 {navLinks.map((link) => (
                   <Link

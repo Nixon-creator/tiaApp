@@ -10,9 +10,9 @@ export function ContactSection() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Contact Us</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Get in Touch</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Let's Build Together</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Have a project in mind? We'd love to hear from you. Fill out the form or contact us directly.
+            Have a project that could shape Africa's future? We'd love to hear from you.
           </p>
         </div>
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
@@ -42,8 +42,8 @@ export function ContactSection() {
                 <Mail className="h-6 w-6 mt-1 text-primary" />
                 <div>
                   <p className="font-semibold">Email</p>
-                  <a href="mailto:contact@numerichub.com" className="text-muted-foreground hover:text-primary transition-colors">
-                    contact@numerichub.com
+                  <a href="mailto:contact@afro-tech.com" className="text-muted-foreground hover:text-primary transition-colors">
+                    contact@afro-tech.com
                   </a>
                 </div>
               </div>
@@ -51,8 +51,8 @@ export function ContactSection() {
                 <Phone className="h-6 w-6 mt-1 text-primary" />
                 <div>
                   <p className="font-semibold">Phone</p>
-                  <a href="tel:+1234567890" className="text-muted-foreground hover:text-primary transition-colors">
-                    +1 (234) 567-890
+                  <a href="tel:+2348000000000" className="text-muted-foreground hover:text-primary transition-colors">
+                    +234 (800) 000-0000
                   </a>
                 </div>
               </div>
@@ -60,7 +60,7 @@ export function ContactSection() {
                 <MapPin className="h-6 w-6 mt-1 text-primary" />
                 <div>
                   <p className="font-semibold">Address</p>
-                  <p className="text-muted-foreground">123 Tech Avenue, Innovation City, 45678</p>
+                  <p className="text-muted-foreground">123 Silicon Lagoon, Lagos, Nigeria</p>
                 </div>
               </div>
             </div>

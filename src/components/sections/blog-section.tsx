@@ -3,28 +3,29 @@ import Link from 'next/link';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import placeholderImages from '@/lib/placeholder-images.json';
 
 const blogPosts = [
   {
-    title: 'The Future of Embedded Systems',
+    title: 'The Rise of Agri-Tech in East Africa',
     date: 'October 26, 2023',
-    excerpt: 'Exploring the trends shaping the next generation of smart devices and IoT.',
-    image: 'https://placehold.co/600x400.png',
-    hint: 'futuristic technology',
+    excerpt: 'How IoT and embedded systems are transforming agriculture from Kenya to Ethiopia.',
+    image: placeholderImages.blog.systems.url,
+    hint: placeholderImages.blog.systems.hint,
   },
   {
-    title: 'Why Next.js is Our Go-To Framework',
+    title: 'Building Pan-African FinTech on Next.js',
     date: 'October 15, 2023',
-    excerpt: 'A deep dive into the features that make Next.js the perfect choice for modern web applications.',
-    image: 'https://placehold.co/600x400.png',
-    hint: 'code editor',
+    excerpt: 'Why we chose Next.js to build secure, scalable financial platforms for the African market.',
+    image: placeholderImages.blog.framework.url,
+    hint: placeholderImages.blog.framework.hint,
   },
   {
-    title: 'Demystifying PCB Design: A Beginner\'s Guide',
+    title: 'Local Hardware Manufacturing: Challenges & Opportunities',
     date: 'September 28, 2023',
-    excerpt: 'Our hardware experts share key principles for effective and efficient printed circuit board design.',
-    image: 'https://placehold.co/600x400.png',
-    hint: 'circuit board',
+    excerpt: 'A look at the growing movement to design and produce PCBs on the continent.',
+    image: placeholderImages.blog.pcb.url,
+    hint: placeholderImages.blog.pcb.hint,
   },
 ];
 
@@ -34,9 +35,9 @@ export function BlogSection() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">News & Insights</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">From Our Blog</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">From Our Tech Hub</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Stay updated with our latest thoughts on technology, project highlights, and company news.
+            Perspectives on technology, innovation, and entrepreneurship in Africa.
           </p>
         </div>
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

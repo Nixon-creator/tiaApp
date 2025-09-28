@@ -10,10 +10,10 @@ export function HeroSection() {
           <div className="flex flex-col justify-center space-y-4 text-center">
             <div className="space-y-2">
               <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-primary">
-                Numeric Hub
+                Afro-Tech
               </h1>
               <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl">
-                Engineering the Future, from Silicon to Screen. We specialize in bespoke electronic systems and cutting-edge web & mobile applications.
+                Powering Africa's Digital Renaissance. We build custom electronic systems and innovative software solutions for a continent on the move.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-2 justify-center">

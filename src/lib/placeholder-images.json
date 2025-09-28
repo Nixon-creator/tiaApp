@@ -1,0 +1,74 @@
+{
+  "team": {
+    "jane": {
+      "url": "https://picsum.photos/seed/10/100/100",
+      "hint": "woman professional"
+    },
+    "john": {
+      "url": "https://picsum.photos/seed/11/100/100",
+      "hint": "man professional"
+    },
+    "alex": {
+      "url": "https://picsum.photos/seed/12/100/100",
+      "hint": "person professional"
+    }
+  },
+  "blog": {
+    "systems": {
+      "url": "https://picsum.photos/seed/13/600/400",
+      "hint": "african technology"
+    },
+    "framework": {
+      "url": "https://picsum.photos/seed/14/600/400",
+      "hint": "code editor"
+    },
+    "pcb": {
+      "url": "https://picsum.photos/seed/15/600/400",
+      "hint": "circuit board"
+    }
+  },
+  "portfolio": {
+    "electronics": {
+      "weather": {
+        "url": "https://picsum.photos/seed/16/600/400",
+        "hint": "african landscape"
+      },
+      "robotics": {
+        "url": "https://picsum.photos/seed/17/600/400",
+        "hint": "robotics kenya"
+      },
+      "smart_agri": {
+        "url": "https://picsum.photos/seed/18/600/400",
+        "hint": "smart agriculture"
+      }
+    },
+    "web": {
+      "fintech": {
+        "url": "https://picsum.photos/seed/19/600/400",
+        "hint": "mobile payment"
+      },
+      "logistics": {
+        "url": "https://picsum.photos/seed/20/600/400",
+        "hint": "logistics africa"
+      },
+      "healthtech": {
+        "url": "https://picsum.photos/seed/21/600/400",
+        "hint": "telemedicine app"
+      }
+    }
+  },
+  "testimonials": {
+    "sarah": {
+      "url": "https://picsum.photos/seed/22/100/100",
+      "hint": "woman professional"
+    },
+    "michael": {
+      "url": "https://picsum.photos/seed/23/100/100",
+      "hint": "man professional"
+    },
+    "david": {
+      "url": "https://picsum.photos/seed/24/100/100",
+      "hint": "male professional"
+    }
+  }
+}

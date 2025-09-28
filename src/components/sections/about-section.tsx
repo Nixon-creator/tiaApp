@@ -1,11 +1,12 @@
 import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import placeholderImages from '@/lib/placeholder-images.json';
 
 const teamMembers = [
-  { name: 'Jane Doe', role: 'Lead Hardware Engineer', avatar: 'https://placehold.co/100x100.png', hint: 'woman portrait' },
-  { name: 'John Smith', role: 'Lead Software Architect', avatar: 'https://placehold.co/100x100.png', hint: 'man portrait' },
-  { name: 'Alex Ray', role: 'Project Manager', avatar: 'https://placehold.co/100x100.png', hint: 'person portrait' },
+  { name: 'Amina Okoro', role: 'Lead Hardware Engineer', avatar: placeholderImages.team.jane.url, hint: placeholderImages.team.jane.hint },
+  { name: 'Kwame Asante', role: 'Lead Software Architect', avatar: placeholderImages.team.john.url, hint: placeholderImages.team.john.hint },
+  { name: 'Fatima Diallo', role: 'Project Director', avatar: placeholderImages.team.alex.url, hint: placeholderImages.team.alex.hint },
 ];
 
 export function AboutSection() {
@@ -16,13 +17,13 @@ export function AboutSection() {
           <div className="space-y-4">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">About Us</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
-              Innovation Through Integration
+              Catalyzing African Innovation
             </h2>
             <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              At Numeric Hub, our mission is to bridge the gap between the physical and digital worlds. We believe in creating elegant, efficient solutions by combining deep expertise in electronic engineering with mastery of modern software development.
+              At Afro-Tech, our mission is to develop homegrown technology that solves local challenges and competes on a global stage. We blend hardware and software expertise to create impactful, scalable solutions.
             </p>
             <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Our core values are precision, partnership, and progress. We work closely with our clients to understand their vision and deliver products that not only meet but exceed expectations.
+              Our core values are community, ingenuity, and excellence. We partner with African businesses and entrepreneurs to build a sustainable tech ecosystem from the ground up.
             </p>
           </div>
           <div className="flex flex-col items-center justify-center">

@@ -5,8 +5,8 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: 'Numeric Hub',
-  description: 'Polytechnic company for electronic systems and web/mobile applications.',
+  title: 'Afro-Tech',
+  description: 'Powering Africa\'s Digital Renaissance. Custom electronics and software solutions.',
   icons: {
     icon: '/favicon.ico',
   },
