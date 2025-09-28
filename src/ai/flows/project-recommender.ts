@@ -13,47 +13,47 @@ import {z} from 'genkit';
 
 // Static portfolio data to be used as a knowledge base for the recommender
 const portfolio = [
-    // Electronic Projects
+    // Projets Électroniques
     {
-      title: 'IoT Weather Station for Farmers',
-      description: 'A rugged, solar-powered device providing real-time, localized weather data to smallholder farmers via SMS.',
+      title: 'Station Météo IoT pour Agriculteurs',
+      description: 'Un appareil robuste, alimenté à l\'énergie solaire, fournissant des données météo localisées en temps réel aux petits agriculteurs par SMS.',
     },
     {
-      title: 'Robotics for Warehouse Automation',
-      description: 'Autonomous mobile robots (AMRs) for sorting and moving packages in a Lagos-based e-commerce warehouse.',
+      title: 'Robotique pour l\'Automatisation d\'Entrepôt',
+      description: 'Robots mobiles autonomes (AMR) pour le tri et le déplacement de colis dans un entrepôt de e-commerce basé à Lagos.',
     },
     {
-      title: 'Smart Agri-Sensor Network',
-      description: 'An embedded system monitoring soil moisture and nutrient levels for a large-scale farm in the Rift Valley.',
+      title: 'Réseau de Capteurs Agricoles Intelligents',
+      description: 'Un système embarqué surveillant l\'humidité du sol et les niveaux de nutriments pour une grande exploitation agricole dans la vallée du Rift.',
     },
     {
-      title: 'Solar-Powered Cold Storage',
-      description: 'A low-cost, modular cold storage solution for off-grid communities to reduce post-harvest losses.',
+      title: 'Stockage Frigorifique à Énergie Solaire',
+      description: 'Une solution de stockage frigorifique modulaire et à faible coût pour les communautés hors réseau afin de réduire les pertes post-récolte.',
     },
     {
-      title: 'Pay-as-you-go Solar Home System',
-      description: 'An IoT-enabled system allowing rural households to access clean energy with mobile money payments.',
+      title: 'Système Solaire Domestique Pay-as-you-go',
+      description: 'Un système compatible IoT permettant aux ménages ruraux d\'accéder à l\'énergie propre avec des paiements par mobile money.',
     },
-    // Web & Mobile Projects
+    // Projets Web & Mobiles
     {
-      title: 'Pan-African FinTech App',
-      description: 'A mobile money and investment application with cross-border transaction capabilities, serving users in 5 countries.',
-    },
-    {
-      title: 'Supply Chain & Logistics Platform',
-      description: 'A SaaS platform optimizing trucking and delivery routes for businesses operating across the SADC region.',
+      title: 'Application FinTech Panafricaine',
+      description: 'Une application de mobile money et d\'investissement avec des capacités de transaction transfrontalière, desservant des utilisateurs dans 5 pays.',
     },
     {
-      title: 'Tele-Health Mobile Service',
-      description: 'A HIPAA-compliant app connecting patients in rural areas with doctors in major cities via video consultation.',
+      title: 'Plateforme de Logistique et Chaîne d\'Approvisionnement',
+      description: 'Une plateforme SaaS optimisant les itinéraires de camionnage et de livraison pour les entreprises opérant dans la région de la SADC.',
     },
     {
-      title: 'Ed-Tech Platform for Remote Learning',
-      description: 'An online learning platform optimized for low-bandwidth environments, providing educational content to students across West Africa.',
+      title: 'Service Mobile de Télésanté',
+      description: 'Une application conforme à la HIPAA connectant les patients des zones rurales aux médecins des grandes villes par vidéoconférence.',
     },
     {
-      title: 'Agent Banking Network Software',
-      description: 'A platform empowering local shop owners to act as bank agents, increasing financial inclusion in remote areas.',
+      title: 'Plateforme Ed-Tech pour l\'Apprentissage à Distance',
+      description: 'Une plateforme d\'apprentissage en ligne optimisée pour les environnements à faible bande passante, fournissant du contenu éducatif aux étudiants d\'Afrique de l\'Ouest.',
+    },
+    {
+      title: 'Logiciel de Réseau Bancaire d\'Agents',
+      description: 'Une plateforme permettant aux commerçants locaux d\'agir comme agents bancaires, augmentant l\'inclusion financière dans les zones reculées.',
     },
 ];
 
@@ -61,20 +61,20 @@ const portfolio = [
 const RecommendProjectsInputSchema = z.object({
   projectDescription: z
     .string()
-    .describe('A description of the desired project requirements.'),
+    .describe('Une description des exigences du projet souhaité.'),
 });
 export type RecommendProjectsInput = z.infer<typeof RecommendProjectsInputSchema>;
 
 const RecommendProjectsOutputSchema = z.object({
   recommendations: z.array(
     z.object({
-      projectName: z.string().describe('The name of the recommended project.'),
-      projectDescription: z.string().describe('A brief description of the project.'),
+      projectName: z.string().describe('Le nom du projet recommandé.'),
+      projectDescription: z.string().describe('Une brève description du projet.'),
       relevanceScore: z
         .number()
-        .describe('A score indicating the relevance of the project to the user input (0-1).'),
+        .describe('Un score indiquant la pertinence du projet par rapport à la demande de l\'utilisateur (0-1).'),
     })
-  ).describe('A list of recommended projects, ranked by relevance.'),
+  ).describe('Une liste de projets recommandés, classés par pertinence.'),
 });
 export type RecommendProjectsOutput = z.infer<typeof RecommendProjectsOutputSchema>;
 
@@ -86,21 +86,21 @@ const prompt = ai.definePrompt({
   name: 'recommendProjectsPrompt',
   input: {schema: RecommendProjectsInputSchema},
   output: {schema: RecommendProjectsOutputSchema},
-  prompt: `You are an AI assistant for Afro-Tech, a company specializing in technology solutions for Africa.
+  prompt: `Vous êtes un assistant IA pour Afro-Tech, une entreprise spécialisée dans les solutions technologiques pour l'Afrique.
 
-  You have access to the following portfolio of past projects:
+  Vous avez accès au portfolio suivant de projets passés :
   {{#each portfolio}}
-  - Project: {{this.title}}
-    Description: {{this.description}}
+  - Projet : {{this.title}}
+    Description : {{this.description}}
   {{/each}}
 
-  Based on the following user-provided project description, recommend the most relevant projects from the portfolio provided above. Focus on solutions that address African challenges and opportunities.
+  Sur la base de la description de projet fournie par l'utilisateur suivante, recommandez les projets les plus pertinents du portfolio fourni ci-dessus. Concentrez-vous sur les solutions qui répondent aux défis et opportunités africains.
 
-  Project Description: {{{projectDescription}}}
+  Description du projet : {{{projectDescription}}}
 
-  Ensure that the relevanceScore accurately reflects how well each project matches the user's needs.
-  Return a list of projects that best fit the description, with a relevance score between 0 and 1.
-  Do not recommend projects that are not in the portfolio. If no projects are relevant, return an empty list.
+  Assurez-vous que le score de pertinence reflète fidèlement la correspondance de chaque projet avec les besoins de l'utilisateur.
+  Renvoyez une liste de projets qui correspondent le mieux à la description, avec un score de pertinence entre 0 et 1.
+  Ne recommandez pas de projets qui ne sont pas dans le portfolio. Si aucun projet n'est pertinent, renvoyez une liste vide.
   `,
 });
 

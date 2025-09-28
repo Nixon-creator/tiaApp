@@ -12,7 +12,7 @@ export function Footer() {
             <span className="font-bold font-headline text-lg">Afro-Tech</span>
           </Link>
           <p className="text-center text-sm leading-loose text-muted-foreground md:text-left">
-            © {new Date().getFullYear()} Afro-Tech. All Rights Reserved.
+            © {new Date().getFullYear()} Afro-Tech. Tous droits réservés.
           </p>
           <div className="flex items-center space-x-2">
             <Button variant="ghost" size="icon" aria-label="Github">

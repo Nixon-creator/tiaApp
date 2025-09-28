@@ -4,9 +4,9 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import placeholderImages from '@/lib/placeholder-images.json';
 
 const teamMembers = [
-  { name: 'Amina Okoro', role: 'Lead Hardware Engineer', avatar: placeholderImages.team.jane.url, hint: placeholderImages.team.jane.hint },
-  { name: 'Kwame Asante', role: 'Lead Software Architect', avatar: placeholderImages.team.john.url, hint: placeholderImages.team.john.hint },
-  { name: 'Fatima Diallo', role: 'Project Director', avatar: placeholderImages.team.alex.url, hint: placeholderImages.team.alex.hint },
+  { name: 'Amina Okoro', role: 'Ingénieure Matériel Principale', avatar: placeholderImages.team.jane.url, hint: placeholderImages.team.jane.hint },
+  { name: 'Kwame Asante', role: 'Architecte Logiciel Principal', avatar: placeholderImages.team.john.url, hint: placeholderImages.team.john.hint },
+  { name: 'Fatima Diallo', role: 'Directrice de Projet', avatar: placeholderImages.team.alex.url, hint: placeholderImages.team.alex.hint },
 ];
 
 export function AboutSection() {
@@ -15,19 +15,19 @@ export function AboutSection() {
       <div className="container px-4 md:px-6">
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="space-y-4">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">About Us</div>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">À Propos de Nous</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
-              Catalyzing African Innovation
+              Catalyser l'Innovation Africaine
             </h2>
             <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              At Afro-Tech, our mission is to develop homegrown technology that solves local challenges and competes on a global stage. We blend hardware and software expertise to create impactful, scalable solutions.
+              Chez Afro-Tech, notre mission est de développer une technologie locale qui résout les défis locaux et rivalise sur la scène mondiale. Nous allions expertise matérielle et logicielle pour créer des solutions percutantes et évolutives.
             </p>
             <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Our core values are community, ingenuity, and excellence. We partner with African businesses and entrepreneurs to build a sustainable tech ecosystem from the ground up.
+              Nos valeurs fondamentales sont la communauté, l'ingéniosité et l'excellence. Nous collaborons avec des entreprises et des entrepreneurs africains pour construire un écosystème technologique durable à partir de la base.
             </p>
           </div>
           <div className="flex flex-col items-center justify-center">
-             <h3 className="text-2xl font-bold tracking-tighter mb-6 font-headline">Meet Our Leadership</h3>
+             <h3 className="text-2xl font-bold tracking-tighter mb-6 font-headline">Rencontrez notre direction</h3>
              <div className="flex flex-wrap justify-center gap-8 md:gap-12">
               {teamMembers.map((member) => (
                 <div key={member.name} className="flex flex-col items-center space-y-2">

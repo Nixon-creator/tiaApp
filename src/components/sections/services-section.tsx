@@ -4,13 +4,13 @@ import { Cpu, AppWindow } from 'lucide-react';
 const services = [
   {
     icon: <Cpu className="h-10 w-10 text-primary" />,
-    title: 'Custom Hardware & IoT',
-    description: 'We design and build custom PCBs, firmware, and embedded systems for Agri-Tech, Fin-Tech, and Clean Energy sectors, built for the African context.',
+    title: 'Matériel personnalisé et IoT',
+    description: 'Nous concevons et fabriquons des circuits imprimés, des firmwares et des systèmes embarqués personnalisés pour les secteurs de l\'Agri-Tech, de la Fin-Tech et des énergies propres, adaptés au contexte africain.',
   },
   {
     icon: <AppWindow className="h-10 w-10 text-primary" />,
-    title: 'Mobile & Web Platforms',
-    description: 'We create robust, scalable, and intuitive digital platforms that work seamlessly across the diverse mobile and internet landscape of the continent.',
+    title: 'Plateformes Web et Mobiles',
+    description: 'Nous créons des plateformes numériques robustes, évolutives et intuitives qui fonctionnent de manière transparente sur le paysage mobile et Internet diversifié du continent.',
   },
 ];
 
@@ -19,10 +19,10 @@ export function ServicesSection() {
     <section id="services" className="w-full py-12 md:py-24 lg:py-32">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
-          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Our Services</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">What We Build</h2>
+          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Nos Services</div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Ce que nous construisons</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            We provide end-to-end hardware and software solutions to help African businesses scale and succeed.
+            Nous fournissons des solutions matérielles et logicielles de bout en bout pour aider les entreprises africaines à se développer et à réussir.
           </p>
         </div>
         <div className="mx-auto grid items-start gap-8 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-5xl">

@@ -5,23 +5,23 @@ import placeholderImages from '@/lib/placeholder-images.json';
 
 const testimonials = [
   {
-    quote: "Afro-Tech's team delivered a robust embedded system ahead of schedule. Their understanding of our local operating environment was crucial to the project's success.",
+    quote: "L'équipe d'Afro-Tech a livré un système embarqué robuste en avance sur le calendrier. Leur compréhension de notre environnement opérationnel local a été cruciale pour le succès du projet.",
     name: 'Sarah Johnson',
     title: 'CTO, Kenya AgriSolutions',
     avatar: placeholderImages.testimonials.sarah.url,
     hint: placeholderImages.testimonials.sarah.hint,
   },
   {
-    quote: 'The mobile app they developed for us has seen incredible adoption across Nigeria. The UI is clean, and it works flawlessly even on low-end devices. True experts in African user experience.',
+    quote: 'L\'application mobile qu\'ils ont développée pour nous a connu une adoption incroyable à travers le Nigeria. L\'interface est épurée et elle fonctionne parfaitement même sur les appareils bas de gamme. De vrais experts de l\'expérience utilisateur africaine.',
     name: 'Michael Chen',
-    title: 'CEO, Lagos Fin-novation',
+    title: 'PDG, Lagos Fin-novation',
     avatar: placeholderImages.testimonials.michael.url,
     hint: placeholderImages.testimonials.michael.hint,
   },
   {
-    quote: 'From PCB design to sourcing components locally, the process was seamless. Afro-Tech is a testament to the world-class engineering talent we have on the continent.',
+    quote: 'De la conception du circuit imprimé à l\'approvisionnement local des composants, le processus a été transparent. Afro-Tech est un témoignage du talent d\'ingénierie de classe mondiale que nous avons sur le continent.',
     name: 'David Rodriguez',
-    title: 'Hardware Lead, Accra-Makes',
+    title: 'Responsable Matériel, Accra-Makes',
     avatar: placeholderImages.testimonials.david.url,
     hint: placeholderImages.testimonials.david.hint,
   },
@@ -32,10 +32,10 @@ export function TestimonialsSection() {
     <section id="testimonials" className="w-full py-12 md:py-24 lg:py-32">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
-          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Testimonials</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">What Our Partners Say</h2>
+          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Témoignages</div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Ce que disent nos partenaires</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            We are proud to have built strong relationships with innovators across the continent. Here's what they think.
+            Nous sommes fiers d'avoir établi des relations solides avec des innovateurs sur tout le continent. Voici ce qu'ils pensent.
           </p>
         </div>
         <Carousel

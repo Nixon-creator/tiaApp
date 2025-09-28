@@ -13,18 +13,18 @@ export function HeroSection() {
                 Afro-Tech
               </h1>
               <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl">
-                Powering Africa's Digital Renaissance. We build custom electronic systems and innovative software solutions for a continent on the move.
+                Moteur de la renaissance numérique de l'Afrique. Nous construisons des systèmes électroniques personnalisés et des solutions logicielles innovantes pour un continent en mouvement.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-2 justify-center">
               <Button asChild size="lg" className="w-full sm:w-auto">
                 <Link href="/services">
-                  Explore Our Services
+                  Découvrez nos services
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="w-full sm:w-auto">
-                <Link href="/portfolio">View Our Work</Link>
+                <Link href="/portfolio">Voir nos réalisations</Link>
               </Button>
             </div>
           </div>

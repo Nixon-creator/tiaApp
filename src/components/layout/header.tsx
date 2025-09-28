@@ -10,8 +10,8 @@ import { VisuallyHidden } from '@radix-ui/react-visually-hidden';
 const navLinks = [
   { href: '/services', label: 'Services' },
   { href: '/portfolio', label: 'Portfolio' },
-  { href: '/recommender', label: 'AI Recommender' },
-  { href: '/about', label: 'About Us' },
+  { href: '/recommender', label: 'Recommandation IA' },
+  { href: '/about', label: 'À Propos' },
   { href: '/blog', label: 'Blog' },
   { href: '/contact', label: 'Contact' },
 ];
@@ -42,12 +42,12 @@ export function Header() {
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="md:hidden">
                 <Menu className="h-5 w-5" />
-                <span className="sr-only">Toggle Menu</span>
+                <span className="sr-only">Ouvrir le menu</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-[300px] sm:w-[400px]">
               <VisuallyHidden>
-                <SheetTitle>Mobile Menu</SheetTitle>
+                <SheetTitle>Menu Mobile</SheetTitle>
               </VisuallyHidden>
               <nav className="flex flex-col gap-4 mt-8">
                 {navLinks.map((link) => (
@@ -64,7 +64,7 @@ export function Header() {
             </SheetContent>
           </Sheet>
           <Button asChild className="hidden md:inline-flex" variant="default">
-            <Link href="/contact">Get a Quote</Link>
+            <Link href="/contact">Obtenir un devis</Link>
           </Button>
         </div>
       </div>

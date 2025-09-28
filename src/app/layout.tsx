@@ -6,7 +6,7 @@ import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
   title: 'Afro-Tech',
-  description: 'Powering Africa\'s Digital Renaissance. Custom electronics and software solutions.',
+  description: 'Moteur de la renaissance numérique de l\'Afrique. Solutions électroniques et logicielles personnalisées.',
   icons: {
     icon: '/favicon.ico',
   },
@@ -18,7 +18,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="!scroll-smooth">
+    <html lang="fr" className="!scroll-smooth">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />

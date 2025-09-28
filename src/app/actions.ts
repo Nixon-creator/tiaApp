@@ -6,7 +6,7 @@ export async function getRecommendedProjects(formData: FormData): Promise<{ reco
   const projectDescription = formData.get('description') as string;
 
   if (!projectDescription || projectDescription.trim().length < 10) {
-    return { error: 'Please provide a more detailed project description.' };
+    return { error: 'Veuillez fournir une description de projet plus détaillée.' };
   }
 
   try {
@@ -18,6 +18,6 @@ export async function getRecommendedProjects(formData: FormData): Promise<{ reco
   } catch (e) {
     console.error(e);
     // Return a generic error to the user for security
-    return { error: 'An unexpected error occurred while generating recommendations. Please try again later.' };
+    return { error: 'Une erreur inattendue est survenue lors de la génération des recommandations. Veuillez réessayer plus tard.' };
   }
 }
